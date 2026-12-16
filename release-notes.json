@@ -1,0 +1,11 @@
+{
+ "version": "0.5.4",
+ "date": "2026-12-16",
+ "notes": [
+  "Danger Zone: a verified factory reset with backup option, typed confirmation and countdown.",
+  "Safe updates: check for updates, see what is new, Update now or Later; nothing activates while another window has unsaved work.",
+  "Website withdrawal control: SAA tells you if its hosted website is withdrawn and still lets you save a backup.",
+  "New Home, tab and section design; Timetable Planning opens Overview when a next step exists.",
+  "No data format change. Schema 6."
+ ]
+}
