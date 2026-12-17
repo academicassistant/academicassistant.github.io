@@ -1,11 +1,16 @@
 {
- "version": "0.5.4",
- "date": "2026-12-16",
+ "version": "0.6.0",
+ "date": "2026-12-17",
  "notes": [
-  "Danger Zone: a verified factory reset with backup option, typed confirmation and countdown.",
-  "Safe updates: check for updates, see what is new, Update now or Later; nothing activates while another window has unsaved work.",
-  "Website withdrawal control: SAA tells you if its hosted website is withdrawn and still lets you save a backup.",
-  "New Home, tab and section design; Timetable Planning opens Overview when a next step exists.",
+  "Home asks what you want to do. A guide for the timetable, pupils, attendance and a first school set-up shows one step at a time, on every page, and can be left and continued.",
+  "All classes are shown beside the class you are working on, with what is still missing.",
+  "Adding the first stream keeps teachers and draft lessons. Streams, groups, curriculum copies and school-day copies show their real effect first and can be undone exactly.",
+  "A class with one class teacher is offered one teacher, or the reason why nobody fits.",
+  "One table for who can teach what.",
+  "Monthly attendance import never replaces a recorded total without its own tick.",
+  "Guides for an examination, the syllabus, pupil support and a new school year. SAA can propose an examination timetable and invigilators, with a preview and Undo.",
+  "Moving from 2027: Standard VI and Standard VII are recommended to graduate, and each is confirmed by itself.",
+  "Reports by purpose, search by task, and plainer names. Old names still work in search.",
   "No data format change. Schema 6."
  ]
 }
