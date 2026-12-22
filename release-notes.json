@@ -1,13 +1,11 @@
 {
- "version": "0.7.0",
- "date": "2026-12-18",
+ "version": "0.7.1",
+ "date": "2026-12-21",
  "notes": [
-  "Home shows one clear next step. “Welcome” appears only in a truly new school, and figures count only classes that are set up or in use.",
-  "Setting up is shorter: subjects and Standard VII are confirmed before they are filled, breaks are optional, and generation, making final and printing say exactly what they do.",
-  "The timetable keeps two lessons of one subject on the same day together more often, and moves free periods later in the day. Nothing that was already better gets worse.",
-  "Surplus periods: after every required lesson is placed, keep a period FREE, use it for an EXTRA lesson, or have it supervised. Extra teaching and duties are shown apart from the required load.",
-  "Syllabus by topics: several topics at once, in your order, with Due today and Overdue told apart, and suggested dates from your terms and timetable. A recorded date never changes without a tick.",
-  "Registering a pupil asks who brought the child, with one name box. Contacts stay as they were. This does not authorise anyone to collect a child.",
-  "New data format, schema 7. Records are copied once, after your approval, and the earlier version keeps its own copy. Earlier versions cannot open a V0.7.0 file: save a backup before you update."
+  "School calendar: your own categories, the classes an entry concerns, teaching on or closed, and repeats. Printed for a year, a term or a month. Activities outside lessons have their own attendance.",
+  "Timetables: teaching is spread more evenly over the week, then supervision. A spare period is offered as supervised, and nothing is stored until you confirm. Teacher-by-day workload view.",
+  "Pupils: a registration workbook with drop-down lists. Nothing is imported without your check, doubtful rows wait for your choice, and the import can be undone.",
+  "Pupil profile: a clearer page, a Parent Profile and a school Comprehensive Profile to print, and a safer parent meeting view. Other screens no longer print with Ctrl+P: use Print or save PDF.",
+  "New data format, schema 8. Records are copied once, after your approval, and the earlier version keeps its own copy. Earlier versions cannot open a V0.7.1 file: save a backup before you update."
  ]
 }
