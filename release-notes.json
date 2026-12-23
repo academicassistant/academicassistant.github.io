@@ -1,11 +1,10 @@
 {
- "version": "0.7.1",
- "date": "2026-12-21",
+ "version": "0.7.2",
+ "date": "2026-12-23",
  "notes": [
-  "School calendar: your own categories, the classes an entry concerns, teaching on or closed, and repeats. Printed for a year, a term or a month. Activities outside lessons have their own attendance.",
-  "Timetables: teaching is spread more evenly over the week, then supervision. A spare period is offered as supervised, and nothing is stored until you confirm. Teacher-by-day workload view.",
-  "Pupils: a registration workbook with drop-down lists. Nothing is imported without your check, doubtful rows wait for your choice, and the import can be undone.",
-  "Pupil profile: a clearer page, a Parent Profile and a school Comprehensive Profile to print, and a safer parent meeting view. Other screens no longer print with Ctrl+P: use Print or save PDF.",
-  "New data format, schema 8. Records are copied once, after your approval, and the earlier version keeps its own copy. Earlier versions cannot open a V0.7.1 file: save a backup before you update."
+  "Homework Timetable: a week of homework for each class that follows the days subjects are taught, checked and confirmed by you, then printed.",
+  "Teacher Management: a directory, profiles, teaching setup, two confidential printed profiles, teachers who have left, and \"Same teacher as before?\" across years. Only the name has to be typed.",
+  "School Calendar has its own place, with a short set-up checklist and suggested school activities. Timetable Planning is now called Teaching Timetable.",
+  "New data format, schema 9. Records are copied once, after your approval, and the earlier version keeps its own copy. Earlier versions cannot open a V0.7.2 file: save a backup before you update."
  ]
 }
