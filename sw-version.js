@@ -1,1 +1,1 @@
-self.SAA_SW_VERSION="0.7.2";
+self.SAA_SW_VERSION="0.7.4";

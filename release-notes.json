@@ -1,10 +1,11 @@
 {
- "version": "0.7.2",
- "date": "2026-12-23",
+ "version": "0.7.4",
+ "date": "2026-12-25",
  "notes": [
-  "Homework Timetable: a week of homework for each class that follows the days subjects are taught, checked and confirmed by you, then printed.",
-  "Teacher Management: a directory, profiles, teaching setup, two confidential printed profiles, teachers who have left, and \"Same teacher as before?\" across years. Only the name has to be typed.",
-  "School Calendar has its own place, with a short set-up checklist and suggested school activities. Timetable Planning is now called Teaching Timetable.",
-  "New data format, schema 9. Records are copied once, after your approval, and the earlier version keeps its own copy. Earlier versions cannot open a V0.7.2 file: save a backup before you update."
+  "Excel templates and exports download straight away when you press Download, with a name made for you.",
+  "Printable documents now have “Download PDF” beside Print. The PDF follows the print preview page for page and is made on this device, without internet.",
+  "Privacy is unchanged: private notes and teacher observations are included only when you tick them.",
+  "Backups and “Save to file” still let you choose where the file goes.",
+  "Downloads go where your browser keeps them; the app does not change your browser settings."
  ]
 }
