@@ -1,11 +1,11 @@
 {
- "version": "0.7.4",
+ "version": "0.7.5",
  "date": "2026-12-25",
  "notes": [
-  "Excel templates and exports download straight away when you press Download, with a name made for you.",
-  "Printable documents now have “Download PDF” beside Print. The PDF follows the print preview page for page and is made on this device, without internet.",
-  "Privacy is unchanged: private notes and teacher observations are included only when you tick them.",
-  "Backups and “Save to file” still let you choose where the file goes.",
-  "Downloads go where your browser keeps them; the app does not change your browser settings."
+  "Updates are found sooner: when SAA opens, when the internet returns, when you come back to it and every hour while it is open.",
+  "SAA says what it is doing: checking, new version found, preparing, ready, up to date, offline or failed.",
+  "A new version is prepared quietly. You choose when to install it: Update now, What’s new or Later.",
+  "A half-published or slow website no longer leaves SAA stuck on “could not be identified”.",
+  "Your records are not changed by an update."
  ]
 }
